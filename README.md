@@ -2,7 +2,7 @@
 
 A small Pacman clone written in C++17 using the [SFML](https://www.sfml-dev.org/) graphics library. Pacman and the three ghosts (Blinky, Pinky, Clyde) move around a grid defined in `map.txt`, eating food while the ghosts alternate between "chase" and "scatter" behavior to hunt Pacman down.
 
-This started as a university lab assignment: the game engine (window, grid, Pacman, rendering) was given, and the ghost AI (`YOUR_CODE_HERE/ghost.cpp` / `ghost.hpp`) was implemented as the assignment. This README documents the whole codebase as it stands and walks through building and running it on Windows, macOS and Linux.
+This started as a university lab assignment: the game engine (window, grid, Pacman, rendering) was given, and the ghost (`YOUR_CODE_HERE/ghost.cpp` / `ghost.hpp`) was implemented as the assignment. This README documents the whole codebase as it stands and walks through building and running it on Windows, macOS and Linux.
 
 ---
 
